@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Consumer Bill Flow"> 
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Simple flow: Login -> Header (auth) -> Fetch consumer -> Fetch bills -> Render -->
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

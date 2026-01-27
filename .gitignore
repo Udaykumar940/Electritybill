@@ -1,0 +1,16 @@
+/.idea
+.vscode
+vendor/
+node_modules/
+*.log
+*.cache
+.env
+.DS_Store
+Thumbs.db
+
+# PHP / XAMPP
+/composer.phar
+/composer.lock
+
+# Ignore database files if any
+*.sql
